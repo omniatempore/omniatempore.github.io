@@ -1,0 +1,5 @@
+# Omnia tempore.
+# Per aspera.
+
+User-agent: *
+Disallow: /
